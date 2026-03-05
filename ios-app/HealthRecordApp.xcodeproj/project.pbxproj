@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C48628CD38CF0E4B0FC3DA /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCED27F1B519CFF56D0FE83B /* ProfileViewModel.swift */; };
+		031BFCFAAC13AAE324B72B80 /* NumberInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A7127EAC3191162DBD2476F /* NumberInputField.swift */; };
+		06CD4CFC81E9E20925D92EE8 /* BPStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42FCF10F34C35B59FFE45220 /* BPStatusCard.swift */; };
+		134855CD10E6C26042DC2301 /* ReminderSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3273D73E746849D09BAABED /* ReminderSettingsView.swift */; };
+		13B5EAB6C2501C3B4632165E /* RecordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A665869E0D7FFC97E54E52 /* RecordViewModel.swift */; };
+		1555C70F923278B34AF08FC1 /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449AF01EC452C9A38369B0F8 /* RecordView.swift */; };
+		1EBC2188853514DB56331CF7 /* AddMedicationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC7D437141AFEA9D4222081 /* AddMedicationView.swift */; };
+		3EBB2A8840883BF7BDE59ACB /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D86AFEB411B9148ECF81774 /* UserProfile.swift */; };
+		40960E42FF4ADC7B69E0DE9A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD08EB900AF434E7BED0B3E /* MainTabView.swift */; };
+		49682747E7A8C67AAFB9567B /* BPStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E4C4117C36940BAFACAB535 /* BPStats.swift */; };
+		61DCA67E956AAA3109EAA5E5 /* Medication.swift in Sources */ = {isa = PBXBuildFile; fileRef = B48D41E0658FC62FAA531601 /* Medication.swift */; };
+		6FE56E7EDF34BDB34B3FFA5C /* ReminderCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF02D48C64C18ACA410F000 /* ReminderCard.swift */; };
+		71A2164751A3AA93093E00A4 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A153E2C9F5B69C1EC9A38CCB /* LoginView.swift */; };
+		79D353AE3AE4F18F5BE88929 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD96647F4EC9134C734C0C6 /* HistoryView.swift */; };
+		7A07D1B3D76825468308539E /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019DE69FF40A8B7EC972E4BD /* NotificationManager.swift */; };
+		80CD82C98D7690C4549C309D /* HealthRecordApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B1A8464B064A6BDD47604A5 /* HealthRecordApp.swift */; };
+		8828CBF80C86CBF8A481D26B /* BloodPressureRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B2A5DCFC8B6997274959A8 /* BloodPressureRecord.swift */; };
+		9266499A8188D3F20D560794 /* HealthProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2EE76E2313C6CDD257A1B37 /* HealthProfileView.swift */; };
+		928735FA4FE1D6B1FCC20D2B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753259ABCA8E9D087874D193 /* HomeViewModel.swift */; };
+		92AD1E6994D378C5DC0377FB /* AppFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E74A23F931B2547352D444F9 /* AppFonts.swift */; };
+		9539CEE56CAAB0ACB5A6374D /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CAF6980512C968321464E6 /* APIClient.swift */; };
+		9733924FC237701728EBE69A /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20C1AE790847E4374BF8460 /* KeychainHelper.swift */; };
+		9747A7AFDE4FFBB80D493C0B /* LargeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF674D8E0F7EE6AD39A7A83D /* LargeButton.swift */; };
+		AD19136C630C4C08FB68EACC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FCF9BC80FC213D475B2108 /* HomeView.swift */; };
+		B821F57153F3910C33A37559 /* MedicationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1677154046BB159C35CFE9 /* MedicationListView.swift */; };
+		BA828AA9FBB3557838521F17 /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D34DBDD52FF095CD7732BD5 /* AnalysisView.swift */; };
+		C41AAB0363EF15201CAF7555 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5B67AB0992ECF8A90BC23E /* ContentView.swift */; };
+		CB857031A6D0C43D7B9ACEF4 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB580A20B9B1B47090B00A86 /* AppColors.swift */; };
+		CBC7D1BAC01DD511C835F23F /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C82EE026C9EB31890DA7DE /* ProfileView.swift */; };
+		D61DF260C25E5844E4599823 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9D306FC25EDAB729739338B /* AppState.swift */; };
+		E8B99E28A54EA102A3D126D5 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCE2063F426B2597066F7BB /* HistoryViewModel.swift */; };
+		E8E92B4DF0D1513837F9FA13 /* AnalysisViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9AB7C5256550D8683D2BBD /* AnalysisViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		019DE69FF40A8B7EC972E4BD /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		17B2A5DCFC8B6997274959A8 /* BloodPressureRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureRecord.swift; sourceTree = "<group>"; };
+		2C1677154046BB159C35CFE9 /* MedicationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationListView.swift; sourceTree = "<group>"; };
+		2CD96647F4EC9134C734C0C6 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3FC7D437141AFEA9D4222081 /* AddMedicationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMedicationView.swift; sourceTree = "<group>"; };
+		40CAF6980512C968321464E6 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		42FCF10F34C35B59FFE45220 /* BPStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BPStatusCard.swift; sourceTree = "<group>"; };
+		449AF01EC452C9A38369B0F8 /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		4B1A8464B064A6BDD47604A5 /* HealthRecordApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthRecordApp.swift; sourceTree = "<group>"; };
+		5141EFFF35ACD6C51F274E4D /* HealthRecordApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HealthRecordApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BF02D48C64C18ACA410F000 /* ReminderCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCard.swift; sourceTree = "<group>"; };
+		5E4C4117C36940BAFACAB535 /* BPStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BPStats.swift; sourceTree = "<group>"; };
+		753259ABCA8E9D087874D193 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		82A665869E0D7FFC97E54E52 /* RecordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordViewModel.swift; sourceTree = "<group>"; };
+		86C82EE026C9EB31890DA7DE /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		8D34DBDD52FF095CD7732BD5 /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		8D86AFEB411B9148ECF81774 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		9A7127EAC3191162DBD2476F /* NumberInputField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberInputField.swift; sourceTree = "<group>"; };
+		A153E2C9F5B69C1EC9A38CCB /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		A3273D73E746849D09BAABED /* ReminderSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSettingsView.swift; sourceTree = "<group>"; };
+		AC5B67AB0992ECF8A90BC23E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		ADCE2063F426B2597066F7BB /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		B48D41E0658FC62FAA531601 /* Medication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Medication.swift; sourceTree = "<group>"; };
+		BFD08EB900AF434E7BED0B3E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		CB580A20B9B1B47090B00A86 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		CC9AB7C5256550D8683D2BBD /* AnalysisViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisViewModel.swift; sourceTree = "<group>"; };
+		D2EE76E2313C6CDD257A1B37 /* HealthProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthProfileView.swift; sourceTree = "<group>"; };
+		D9D306FC25EDAB729739338B /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		DCED27F1B519CFF56D0FE83B /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		DF674D8E0F7EE6AD39A7A83D /* LargeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeButton.swift; sourceTree = "<group>"; };
+		E20C1AE790847E4374BF8460 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		E74A23F931B2547352D444F9 /* AppFonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFonts.swift; sourceTree = "<group>"; };
+		F4FCF9BC80FC213D475B2108 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A9E872B0C4F3AB11D258C39F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0562F66D6415683515972DD3 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				5E4C4117C36940BAFACAB535 /* BPStats.swift */,
+				17B2A5DCFC8B6997274959A8 /* BloodPressureRecord.swift */,
+				B48D41E0658FC62FAA531601 /* Medication.swift */,
+				8D86AFEB411B9148ECF81774 /* UserProfile.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				9EDB0E33C02B730A61B22743 /* HealthRecordApp */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1F55D2CCB93D02EA3F9F33A6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C22C5B6AF7FEBE74ACF3A0FC /* Analysis */,
+				2A1C55C0D858DAFBA500C382 /* Auth */,
+				2752CFF278C598D623A50A11 /* History */,
+				AD4E2E416833B515B6D1F238 /* Home */,
+				779FEF92ABE0D03048FA2C72 /* Profile */,
+				A718CA70D9D34DA7EFBF39E7 /* Record */,
+				BFD08EB900AF434E7BED0B3E /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		21C252CEF6BDC965AF638B79 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				42FCF10F34C35B59FFE45220 /* BPStatusCard.swift */,
+				DF674D8E0F7EE6AD39A7A83D /* LargeButton.swift */,
+				9A7127EAC3191162DBD2476F /* NumberInputField.swift */,
+				5BF02D48C64C18ACA410F000 /* ReminderCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2752CFF278C598D623A50A11 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				2CD96647F4EC9134C734C0C6 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		2A1C55C0D858DAFBA500C382 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				A153E2C9F5B69C1EC9A38CCB /* LoginView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		35B46F2D7D40A841BFEEA3CA /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				0562F66D6415683515972DD3 /* Entities */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		36C781CD2487E46CC71EA8DA /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				FECF214100034ABA608DF1C7 /* Remote */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		779FEF92ABE0D03048FA2C72 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				3FC7D437141AFEA9D4222081 /* AddMedicationView.swift */,
+				D2EE76E2313C6CDD257A1B37 /* HealthProfileView.swift */,
+				2C1677154046BB159C35CFE9 /* MedicationListView.swift */,
+				86C82EE026C9EB31890DA7DE /* ProfileView.swift */,
+				A3273D73E746849D09BAABED /* ReminderSettingsView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		8D87BD312BB03CD8DAD33E23 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				21C252CEF6BDC965AF638B79 /* Components */,
+				9C93B3CC0023975F7117E635 /* ViewModels */,
+				1F55D2CCB93D02EA3F9F33A6 /* Views */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		9588614E0726C97999D8E6CE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				E20C1AE790847E4374BF8460 /* KeychainHelper.swift */,
+				019DE69FF40A8B7EC972E4BD /* NotificationManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		9C93B3CC0023975F7117E635 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				CC9AB7C5256550D8683D2BBD /* AnalysisViewModel.swift */,
+				ADCE2063F426B2597066F7BB /* HistoryViewModel.swift */,
+				753259ABCA8E9D087874D193 /* HomeViewModel.swift */,
+				DCED27F1B519CFF56D0FE83B /* ProfileViewModel.swift */,
+				82A665869E0D7FFC97E54E52 /* RecordViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9EDB0E33C02B730A61B22743 /* HealthRecordApp */ = {
+			isa = PBXGroup;
+			children = (
+				FB8742665FD44134947B1F7C /* App */,
+				36C781CD2487E46CC71EA8DA /* Data */,
+				35B46F2D7D40A841BFEEA3CA /* Domain */,
+				FEEAC7B442969A4B5CED3F81 /* Infrastructure */,
+				8D87BD312BB03CD8DAD33E23 /* Presentation */,
+			);
+			path = HealthRecordApp;
+			sourceTree = "<group>";
+		};
+		A718CA70D9D34DA7EFBF39E7 /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				449AF01EC452C9A38369B0F8 /* RecordView.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		AD4E2E416833B515B6D1F238 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				F4FCF9BC80FC213D475B2108 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5141EFFF35ACD6C51F274E4D /* HealthRecordApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD8DED6FC4B23EC6BEB99929 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				CB580A20B9B1B47090B00A86 /* AppColors.swift */,
+				E74A23F931B2547352D444F9 /* AppFonts.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		C22C5B6AF7FEBE74ACF3A0FC /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+				8D34DBDD52FF095CD7732BD5 /* AnalysisView.swift */,
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
+		FB8742665FD44134947B1F7C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D9D306FC25EDAB729739338B /* AppState.swift */,
+				AC5B67AB0992ECF8A90BC23E /* ContentView.swift */,
+				4B1A8464B064A6BDD47604A5 /* HealthRecordApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FECF214100034ABA608DF1C7 /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+				40CAF6980512C968321464E6 /* APIClient.swift */,
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		FEEAC7B442969A4B5CED3F81 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				BD8DED6FC4B23EC6BEB99929 /* Constants */,
+				9588614E0726C97999D8E6CE /* Utils */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		147982BEBBBCF1EA792C8730 /* HealthRecordApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0940312D5B1CC5AC53510955 /* Build configuration list for PBXNativeTarget "HealthRecordApp" */;
+			buildPhases = (
+				7EE609159AC086BAB15FF998 /* Sources */,
+				A9E872B0C4F3AB11D258C39F /* Frameworks */,
+				A2892AFC2D88060C0AA91373 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HealthRecordApp;
+			productName = HealthRecordApp;
+			productReference = 5141EFFF35ACD6C51F274E4D /* HealthRecordApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = ED1E725F939981FEAA4F7D8B /* Build configuration list for PBXProject "HealthRecordApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				147982BEBBBCF1EA792C8730 /* HealthRecordApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A2892AFC2D88060C0AA91373 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7EE609159AC086BAB15FF998 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D61DF260C25E5844E4599823 /* AppState.swift in Sources */,
+				C41AAB0363EF15201CAF7555 /* ContentView.swift in Sources */,
+				80CD82C98D7690C4549C309D /* HealthRecordApp.swift in Sources */,
+				9539CEE56CAAB0ACB5A6374D /* APIClient.swift in Sources */,
+				49682747E7A8C67AAFB9567B /* BPStats.swift in Sources */,
+				8828CBF80C86CBF8A481D26B /* BloodPressureRecord.swift in Sources */,
+				61DCA67E956AAA3109EAA5E5 /* Medication.swift in Sources */,
+				3EBB2A8840883BF7BDE59ACB /* UserProfile.swift in Sources */,
+				CB857031A6D0C43D7B9ACEF4 /* AppColors.swift in Sources */,
+				92AD1E6994D378C5DC0377FB /* AppFonts.swift in Sources */,
+				9733924FC237701728EBE69A /* KeychainHelper.swift in Sources */,
+				7A07D1B3D76825468308539E /* NotificationManager.swift in Sources */,
+				06CD4CFC81E9E20925D92EE8 /* BPStatusCard.swift in Sources */,
+				9747A7AFDE4FFBB80D493C0B /* LargeButton.swift in Sources */,
+				031BFCFAAC13AAE324B72B80 /* NumberInputField.swift in Sources */,
+				6FE56E7EDF34BDB34B3FFA5C /* ReminderCard.swift in Sources */,
+				E8E92B4DF0D1513837F9FA13 /* AnalysisViewModel.swift in Sources */,
+				E8B99E28A54EA102A3D126D5 /* HistoryViewModel.swift in Sources */,
+				928735FA4FE1D6B1FCC20D2B /* HomeViewModel.swift in Sources */,
+				00C48628CD38CF0E4B0FC3DA /* ProfileViewModel.swift in Sources */,
+				13B5EAB6C2501C3B4632165E /* RecordViewModel.swift in Sources */,
+				BA828AA9FBB3557838521F17 /* AnalysisView.swift in Sources */,
+				71A2164751A3AA93093E00A4 /* LoginView.swift in Sources */,
+				79D353AE3AE4F18F5BE88929 /* HistoryView.swift in Sources */,
+				AD19136C630C4C08FB68EACC /* HomeView.swift in Sources */,
+				40960E42FF4ADC7B69E0DE9A /* MainTabView.swift in Sources */,
+				1EBC2188853514DB56331CF7 /* AddMedicationView.swift in Sources */,
+				9266499A8188D3F20D560794 /* HealthProfileView.swift in Sources */,
+				B821F57153F3910C33A37559 /* MedicationListView.swift in Sources */,
+				CBC7D1BAC01DD511C835F23F /* ProfileView.swift in Sources */,
+				134855CD10E6C26042DC2301 /* ReminderSettingsView.swift in Sources */,
+				1555C70F923278B34AF08FC1 /* RecordView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4AAAF176EAE5C260B2A56F72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NM6W8G3JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "健康伴侣";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cclikejoy.healthmate.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		76F69A6866C22D0656C1051C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A3DC688A5716C15E21642FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NM6W8G3JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "健康伴侣";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cclikejoy.healthmate.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A80C87E58DB55BCE7EBC3148 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0940312D5B1CC5AC53510955 /* Build configuration list for PBXNativeTarget "HealthRecordApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AAAF176EAE5C260B2A56F72 /* Debug */,
+				A3DC688A5716C15E21642FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED1E725F939981FEAA4F7D8B /* Build configuration list for PBXProject "HealthRecordApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80C87E58DB55BCE7EBC3148 /* Debug */,
+				76F69A6866C22D0656C1051C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}
