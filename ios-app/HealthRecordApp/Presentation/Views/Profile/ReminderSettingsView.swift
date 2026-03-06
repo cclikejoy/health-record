@@ -187,7 +187,7 @@ struct ReminderTimeRow: View {
                 
                 Toggle("", isOn: $isEnabled)
                     .tint(AppColors.primary)
-                    .onChange(of: isEnabled) { _ in onChange() }
+                    .onChange(of: isEnabled) { onChange() }
             }
             
             if isEnabled {
@@ -195,9 +195,9 @@ struct ReminderTimeRow: View {
                     .datePickerStyle(.wheel)
                     .labelsHidden()
                     .frame(height: 100)
-                    .onChange(of: selectedTime) { newValue in
-                        hour = Calendar.current.component(.hour, from: newValue)
-                        minute = Calendar.current.component(.minute, from: newValue)
+                    .onChange(of: selectedTime) {
+                        hour = Calendar.current.component(.hour, from: selectedTime)
+                        minute = Calendar.current.component(.minute, from: selectedTime)
                         onChange()
                     }
                     .transition(.opacity.combined(with: .move(edge: .top)))

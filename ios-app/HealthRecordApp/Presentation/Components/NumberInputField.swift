@@ -6,7 +6,9 @@ struct NumberInputField: View {
     let hint: String
     @Binding var value: String
     let onSubmit: () -> Void
-    @FocusState.Binding var isFocused: Bool
+    var isFocused: Bool = false
+    
+    @FocusState private var fieldFocused: Bool
     
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -20,7 +22,7 @@ struct NumberInputField: View {
                     .foregroundColor(AppColors.textPrimary)
                     .keyboardType(.numberPad)
                     .multilineTextAlignment(.center)
-                    .focused($isFocused)
+                    .focused($fieldFocused)
                     .onSubmit(onSubmit)
                     .frame(maxWidth: .infinity)
                 
@@ -34,27 +36,30 @@ struct NumberInputField: View {
             .background(
                 ZStack {
                     RoundedRectangle(cornerRadius: 20)
-                        .fill(isFocused ? AppColors.secondaryBackground : AppColors.cardBackground)
+                        .fill(fieldFocused ? AppColors.secondaryBackground : AppColors.cardBackground)
                     
                     RoundedRectangle(cornerRadius: 20)
                         .stroke(
-                            isFocused ? AppColors.primary : Color.clear,
+                            fieldFocused ? AppColors.primary : Color.clear,
                             lineWidth: 2
                         )
                 }
                 .shadow(
-                    color: isFocused ? AppColors.elevatedCardShadow : AppColors.softCardShadow,
-                    radius: isFocused ? 12 : 8,
+                    color: fieldFocused ? AppColors.elevatedCardShadow : AppColors.softCardShadow,
+                    radius: fieldFocused ? 12 : 8,
                     x: 0,
-                    y: isFocused ? 4 : 2
+                    y: fieldFocused ? 4 : 2
                 )
             )
-            .animation(.easeInOut(duration: 0.2), value: isFocused)
+            .animation(.easeInOut(duration: 0.2), value: fieldFocused)
             
             Text(hint)
                 .font(AppFonts.caption(14))
                 .foregroundColor(AppColors.textTertiary)
                 .padding(.leading, 4)
+        }
+        .onChange(of: isFocused) {
+            fieldFocused = isFocused
         }
     }
 }

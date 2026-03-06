@@ -66,8 +66,9 @@ struct RecordView: View {
                             hint: "正常范围：90 - 120",
                             value: $viewModel.systolic,
                             onSubmit: { focusedField = .diastolic },
-                            isFocused: $focusedField.equals(.systolic)
+                            isFocused: focusedField == .systolic
                         )
+                        .focused($focusedField, equals: .systolic)
                         .opacity(appear ? 1 : 0)
                         .offset(y: appear ? 0 : 15)
                         
@@ -77,8 +78,9 @@ struct RecordView: View {
                             hint: "正常范围：60 - 80",
                             value: $viewModel.diastolic,
                             onSubmit: { focusedField = .heartRate },
-                            isFocused: $focusedField.equals(.diastolic)
+                            isFocused: focusedField == .diastolic
                         )
+                        .focused($focusedField, equals: .diastolic)
                         .opacity(appear ? 1 : 0)
                         .offset(y: appear ? 0 : 15)
                         
@@ -88,8 +90,9 @@ struct RecordView: View {
                             hint: "正常范围：60 - 100",
                             value: $viewModel.heartRate,
                             onSubmit: { focusedField = nil },
-                            isFocused: $focusedField.equals(.heartRate)
+                            isFocused: focusedField == .heartRate
                         )
+                        .focused($focusedField, equals: .heartRate)
                         .opacity(appear ? 1 : 0)
                         .offset(y: appear ? 0 : 15)
                     }
@@ -172,7 +175,7 @@ struct RecordView: View {
             .navigationTitle("记录血压")
             .navigationBarTitleDisplayMode(.large)
             .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) {
+                ToolbarItem(placement: .cancellationAction) {
                     Button("取消") {
                         dismiss()
                     }
@@ -187,8 +190,8 @@ struct RecordView: View {
                 appear = true
             }
         }
-        .onChange(of: viewModel.showSuccess) { success in
-            if success {
+        .onChange(of: viewModel.showSuccess) {
+            if viewModel.showSuccess {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
                     dismiss()
                 }
@@ -251,20 +254,5 @@ struct SuccessOverlay: View {
                 checkScale = 1.0
             }
         }
-    }
-}
-
-extension FocusState where Value == RecordView.Field? {
-    func equals(_ field: RecordView.Field) -> Binding<Bool> {
-        Binding(
-            get: { self.wrappedValue == field },
-            set: { newValue in
-                if newValue {
-                    self.wrappedValue = field
-                } else if self.wrappedValue == field {
-                    self.wrappedValue = nil
-                }
-            }
-        )
     }
 }
